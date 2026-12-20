@@ -1,0 +1,14 @@
+Designator,Footprint,Quantity,Value,LCSC Part #,Source,Unit Price (USD),Total Price (USD)
+C1,C_Disc_D7.5mm_W2.5mm_P5.00mm,1,0.01uF,,DigiKey,0.10,0.10
+C2,CP_Radial_D5.0mm_P2.00mm,1,1uF,,DigiKey,0.10,0.10
+"D1, D10, D2, D3, D4, D5, D6, D7, D8, D9",LED_D3.0mm,10,LED,,DigiKey,0.17,1.70
+J1,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02_Socket,,DigiKey,0.80,0.80
+J2,PinHeader_1x01_P2.54mm_Vertical,1,Conn_01x01_Socket,,DigiKey,0.10,0.10
+R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,470 ohm,,DigiKey,0.10,0.10
+R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,1k ohm,,DigiKey,0.10,0.10
+RV1,Potentiometer_Vishay_T93YA_Vertical,1,50k ohm,,DigiKey,2.19,2.19
+U1,DIP-8_W7.62mm,1,NE555P,,DigiKey,0.59,0.59
+U2,N16,1,4017,,DigiKey,1.39,1.39
+PCB,Main PCB,1,Main PCB,,JLCPCB,2.00,2.00
+,,,Components Subtotal,,,,7.17
+,,,Total,,,,9.17
